@@ -23,6 +23,11 @@ spring:
           predicates:
             - Path=/pagos/**
 
+        - id: broker-message-be
+          uri: lb://BROKER-MESSAGE-BE
+          predicates:
+            - Path=/envios/**
+
 eureka:
   client:
     service-url:
